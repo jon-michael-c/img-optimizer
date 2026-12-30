@@ -6,7 +6,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { useTheme } from "@/hooks/use-theme";
-import { Zap, Sun, Moon, Monitor } from "lucide-react";
+import { Sun, Moon, Monitor } from "lucide-react";
 
 export function Header() {
   const { theme, resolved, toggle } = useTheme();
@@ -19,9 +19,7 @@ export function Header() {
     <header className="sticky top-0 z-30 border-b bg-background">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4">
         <div className="flex items-center gap-3">
-          <div className="flex size-9 items-center justify-center rounded-lg bg-brand text-white">
-            <Zap className="size-5" />
-          </div>
+          <img src="/icons/logo.svg" alt="" className="size-9" />
           <div className="leading-tight">
             <h1 className="text-base font-semibold tracking-tight">
               Image <span className="text-brand">Optimizer</span>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <!-- #427bff is the light theme's brand color; hex so non-CSS rasterizers can read it -->
+  <rect width="64" height="64" rx="14" fill="#427bff"/>
+  <circle cx="19" cy="19" r="6" fill="#fff"/>
+  <path d="M12 50 26 32l8 10 6-6 12 14Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M51 13 39 25M39 15v10h10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
